@@ -1,0 +1,17 @@
+{
+  "name": "chatandroid-turso-server",
+  "version": "1.0.0",
+  "description": "Backend API for ChatAndroid powered by Express and Turso (libSQL)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
